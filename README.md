@@ -19,5 +19,4 @@ skills/                       agent skills for long sessions, one plugin for Cla
 revelio/                      host-level dependency audit CLI for macOS and Linux
 vscode-minimal-file-path/     zero-dependency file path + diff indicator for the status bar
 apm-lab/                      hands-on lab: share Copilot skills and agents across repos with APM
-actions-reusable/             reusable GitHub Actions workflows
 ```

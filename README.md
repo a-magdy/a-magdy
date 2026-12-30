@@ -3,8 +3,8 @@ $ whoami
 ahmed magdy · copenhagen, denmark
 
 $ cat about.txt
-I build developer tooling and help teams automate:
-GitHub Actions, Copilot and agent workflows.
+I build developer tools and agent workflows that take
+the repetitive work off engineering teams.
 
 $ cat now.txt
 - agent skills shared between Claude Code and Copilot CLI
